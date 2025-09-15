@@ -13,7 +13,7 @@ This project dives into Zomato’s data using PostgreSQL to uncover insights abo
   	understanding rating distributions, and comparing restaurant pricing across different locations.
 
 # ERD
-![]()
+![](https://github.com/SatavisaMoitra/Zomato-Postgre-SQL-Project/blob/main/Screenshot%202025-09-10%20013235.png)
 
 
 # Food-restaurant-sql-analysis/
